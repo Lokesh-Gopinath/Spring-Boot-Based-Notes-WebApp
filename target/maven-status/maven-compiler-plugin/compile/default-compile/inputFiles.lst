@@ -1,0 +1,15 @@
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/NotesApiApplication.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/config/SecurityConfig.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/controller/NoteController.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/entity/AppUser.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/entity/Note.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/exception/GlobalExceptionHandler.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/exception/ResourceNotFoundException.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/repository/AppUserRepository.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/repository/NoteRepository.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/service/AuthService.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/service/NoteService.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/web/HomeController.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/web/NoteWebController.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/web/dto/LoginForm.java
+/workspaces/Spring-Boot-Based-Notes-WebApp/src/main/java/com/example/notesapi/web/dto/SignupForm.java
